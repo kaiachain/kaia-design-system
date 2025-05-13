@@ -1,6 +1,6 @@
 {
   "name": "@kaiachain/kaia-design-system",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "license": "MIT",
   "type": "module",
   "main": "dist/index.js",
@@ -71,5 +71,21 @@
     "@emotion/styled": "^11.13.0",
     "lodash": "^4.17.21",
     "react-click-away-listener": "^2.2.3"
-  }
+  },
+  "homepage": "https://github.com/kaiachain/kaia-design-system",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaiachain/kaia-design-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kaiachain/kaia-design-system/issues"
+  },
+  "keywords": [
+    "kaia",
+    "design-system",
+    "ui",
+    "components",
+    "react",
+    "frontend"
+  ]
 }
